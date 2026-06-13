@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExpenseChart</string>
+    <!-- Tabs -->
+    <string name="tab_bars">Bars</string>
+    <string name="tab_lines">Lines</string>
+    <string name="tab_combined">Combined</string>
+    <!-- Chart titles -->
+    <string name="chart_title_category">
+Expenses by Category</string>
+    <string name="chart_title_daily">
+Last 7 Days Expenses</string>
+    <string name="chart_title_combined">
+Expenses vs Budget</string>
+    <!-- Expense categories -->
+    <string name="category_food">Food</string>
+    <string name="category_transport">
+Transport</string>
+    <string name="category_entertainment">
+Entertainment</string>
+    <string name="category_health">Health</string>
+    <!-- Days of the week (abbreviated) -->
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+    <!-- Other texts -->
+    <string name="budget_label">
+Daily budget</string>
+    <string name="currency_symbol">$</string>
+</resources>
